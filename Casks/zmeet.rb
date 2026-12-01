@@ -1,6 +1,6 @@
 cask "zmeet" do
-  version "1.19.4"
-  sha256 "86b27f28a80105c21aee9fa69a9ac9b55d6efd3bd719dbc75abf3f0dccd7be14"
+  version "1.19.5"
+  sha256 "701d4fd469dc995fd087f21e261d5c480b4d23ae994f81a464e59513720faef4"
 
   url "https://github.com/umzcio/zMeet/releases/download/v#{version}/zMeet-#{version}.dmg"
   name "zMeet"
